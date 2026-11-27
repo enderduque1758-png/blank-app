@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Token Radar Wallet</title><meta name="theme-color" content="#080d14">
+<link rel="stylesheet" href="./style.css">
+<script src="./app.js" defer></script>
+</head><body>
+<div class="layout">
+<aside class="sidebar"><div class="brand"><div class="logo">◈</div><div><b>TOKEN<span>RADAR</span></b><small>SOLANA WALLET INTEL</small></div></div>
+<div class="network"><span>◎</span><div><b>Solana Mainnet</b><small>Public network</small></div></div>
+<p class="label">WALLET</p><div class="nav active">◈ Overview</div><div class="nav">✧ Early Radar</div><div class="nav">▣ Watchlist <small id="saved-count">0</small></div><div class="nav">♢ Security Monitor</div>
+<div class="secure">♧ <div><b>Self-custody</b><small>Keys stay in your wallet</small></div></div></aside>
+<main><header><span>Wallet / <b>Overview</b></span><div class="right"><span class="live">● Solana</span><button id="connect" class="connect">◈ Connect wallet</button></div></header>
+<div class="content"><section class="hero"><div><small class="eyebrow">PERSONAL WEB3 TERMINAL</small><h1>Your Solana<br><em>command center.</em></h1><p>Wallet balance, early token discovery and market risk clues in one workspace.</p></div><div class="orb">◎<small>SOLANA</small></div></section>
+<section class="cards"><div class="balance"><small>WALLET BALANCE · SELF-CUSTODY</small><h2 id="balance">— — —</h2><p id="wallet-note">Connect wallet to display your SOL balance</p><button id="connect2">◈ Connect wallet</button></div><div class="stat"><small>NEW POOLS SCANNED</small><b id="pool-count">—</b><span>Recent Solana pools</span></div><div class="stat"><small>SAVED TOKENS</small><b id="saved-count2">0</b><span>Local watchlist</span></div></section>
+<section class="radar"><div class="head"><div><small class="eyebrow">DISCOVERY ENGINE / PUBLIC DATA</small><h2>Early token radar</h2><p>Recent pools ranked by liquidity, volume and early momentum.</p></div><button id="refresh" class="refresh">↻ Refresh</button></div>
+<div class="tools"><label class="search">⌕ <input id="search" placeholder="Search token or contract"></label><span>ϟ GeckoTerminal · Public API</span></div><div id="error" class="error" hidden></div>
+<div class="tablewrap"><table><thead><tr><th>ASSET</th><th>AGE</th><th>PRICE</th><th>LIQUIDITY</th><th>VOLUME 24H</th><th>24H</th><th>GROWTH</th><th></th></tr></thead><tbody id="rows"></tbody></table><div id="empty" class="empty">Loading new Solana pools…</div></div>
+<footer><span id="found">Loading…</span><span>Growth score is heuristic, not a safety certification or profit probability.</span></footer></section>
+<section class="bottom"><div><h3>✧ Growth signals</h3><p>Fresh pools, volume relative to liquidity and positive price momentum.</p></div><div><h3>♢ Security monitor</h3><p>Pool metrics only. Mint/freeze authority, holder concentration and rug risks require separate on-chain checks.</p></div></section>
+<div class="footer">Token Radar Wallet · Solana · Non-custodial interface · Never asks for seed phrases</div></div></main></div></body></html>
