@@ -2,6 +2,7 @@ const $=id=>document.getElementById(id);const CHAINS=['solana','ethereum','base'
 const fmt=n=>!Number.isFinite(+n)?'—':(+n>=1e6?'$'+(+n/1e6).toFixed(2)+'m':+n>=1e3?'$'+(+n/1e3).toFixed(1)+'k':'$'+(+n).toFixed(2));
 const age=d=>{let h=Math.max(0,(Date.now()-new Date(d||Date.now()).getTime())/36e5);return h<1?Math.max(1,Math.round(h*60))+'m':h<48?h.toFixed(1)+'h':Math.floor(h/24)+'d'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('./service-worker.js').catch(err=>console.warn('Service worker registration failed; in-page alerts remain available.',err))}
 let liveAlerts=[];let alertSequence=0;
 async function safeNotify(title,body,tag='pmr-alert'){
  try{
